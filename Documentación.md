@@ -69,7 +69,7 @@ Este proyecto está licenciado bajo la **Creative Commons Attribution-ShareAlike
 
 ### 📷 Imagen de Referencia
 
-![Portada Wiki](P0/wiki/eif-logo.png)
+![Portada Wiki](P0/wiki/portada.png)
 
 ---
 
