@@ -40,14 +40,6 @@ Soy Raúl Jiménez Luis estudiante de Ingeniería de Telecomunicaciones con espe
 
 ---
 
-## 🔃 Panel Lateral Índice
-
-- [Práctica 1](P1/wiki/README.md)
-- [Práctica 2](P2/wiki/README.md)
-- [Práctica 3](P3/wiki/README.md)
-
----
-
 ## 📚 Enlaces de Interés
 
 - [Markdown Guide](https://www.markdownguide.org/)
