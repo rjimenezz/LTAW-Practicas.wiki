@@ -63,13 +63,13 @@ Este proyecto está licenciado bajo la **Creative Commons Attribution-ShareAlike
 
 [LTAW-Practicas ](https://github.com/rjimenezz/LTAW-Practicas)© 2025 by [Raúl Jiménez Luis ](https://github.com/rjimenezz)is licensed under Creative Commons Attribution-NoDerivatives 4.0 International
 
-![Licencia](https://github.com/rjimenezz/LTAW-Practicas/tree/main/P0/wiki/by-nd.png")
+![Licencia](https://github.com/rjimenezz/LTAW-Practicas/blob/main/P0/wiki/by-nd.png)
 
 ---
 
 ### 📷 Imagen de Referencia
 
-![Portada Wiki](https://github.com/rjimenezz/LTAW-Practicas/tree/main/P0/wiki/portada.png)
+![Portada Wiki](https://github.com/rjimenezz/LTAW-Practicas/blob/main/P0/wiki/portada.png)
 
 ---
 
