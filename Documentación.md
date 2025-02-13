@@ -1,7 +1,73 @@
-* Portada o cabecera general (para saber en qué lugar de la wiki estamos)
-* Índice de contenido: Enlaces a las diferentes secciones de la página principal
-* Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
-* Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
-* Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
+# LTAW - Prácticas
+
+## 🌟 Bienvenido a la Wiki de LTAW-Practicas
+
+Este espacio contiene toda la documentación relacionada con las prácticas de la asignatura **LTAW**.
+
+---
+
+## 🔍 Índice de Contenidos
+
+- [Breve CV](#breve-cv)
+- [Descripción Técnica del Equipo](#descripción-técnica-del-equipo)
+- [Panel Lateral Índice](#panel-lateral-índice)
+- [Enlaces de Interés](#enlaces-de-interés)
+- [Licencia](#licencia)
+
+---
+
+## 👤 Breve CV
+
+Soy Raúl Jiménez Luis estudiante de Ingeniería de Telecomunicaciones con especialización en Sistemas Audiovisuales y Multimedia. Apasionado por la programación y el desarrollo de software aplicado a imagen, sonido y procesamiento de señales. Experiencia en proyectos académicos de desarrollo con Python y JavaScript y herramientas como MATLAB. .
+
+- **GitHub**: [Mi Perfil](https://github.com/rjimenezz)
+- **Correo de la universidad**: [r.jimenez.2021@alumnos.urjc.es](mailto:r.jimenez.2021@alumnos.urjc.es)
+- **Correo personal**: [rauljimenezluis@gmail.com](mailto:rauljimenezluis@gmail.com)
+
+---
+
+## 🖥️ Descripción Técnica del Equipo
+
+| Componente  | Especificaciones |
+|------------|----------------|
+| **CPU** | AMD Ryzen 7 7700X 8-Core Processor |
+| **GPU** | AMD Ryzen RX 7800X XT |
+| **RAM** | 32GB DDR5 |
+| **GPU** | NVIDIA RTX 3060 |
+| **Almacenamiento** | SSD NVMe 2TB |
+| **S.O.** | Windows 11 Home |
+| **Periféricos** | Teclado mecánico, Ratón Logitech G203, Doble pantalla:  27" QHD y 27" FHD |
+
+---
+
+## 🔃 Panel Lateral Índice
+
+- [Práctica 1](P1/wiki/README.md)
+- [Práctica 2](P2/wiki/README.md)
+- [Práctica 3](P3/wiki/README.md)
+
+---
+
+## 📚 Enlaces de Interés
+
+- [Markdown Guide](https://www.markdownguide.org/)
+- [Repositorio Oficial de la Asignatura](https://github.com/curso-LTAW)
+- [Documentación de Git](https://git-scm.com/doc)
+
+---
+
+## 📚 Licencia
+
+Este proyecto está licenciado bajo la **Creative Commons Attribution-ShareAlike (CC BY-SA)**.
+
+![Licencia](P0/wiki/Logo-cc-by-sa.svg")
+
+---
+
+### 📷 Imagen de Referencia
+
+![Portada Wiki](P0/wiki/portada.png)
+
+---
+
+¡Gracias por visitar la wiki! 🚀
