@@ -60,13 +60,16 @@ Soy Raúl Jiménez Luis estudiante de Ingeniería de Telecomunicaciones con espe
 
 Este proyecto está licenciado bajo la **Creative Commons Attribution-ShareAlike (CC BY-SA)**.
 
-![Licencia](P0/wiki/Logo-cc-by-sa.svg")
+
+[LTAW-Practicas ](https://github.com/rjimenezz/LTAW-Practicas)© 2025 by [Raúl Jiménez Luis ](https://github.com/rjimenezz)is licensed under Creative Commons Attribution-NoDerivatives 4.0 International
+
+![Licencia](P0/wiki/by-nd.png")
 
 ---
 
 ### 📷 Imagen de Referencia
 
-![Portada Wiki](P0/wiki/portada.png)
+![Portada Wiki](P0/wiki/eif-logo.png)
 
 ---
 
