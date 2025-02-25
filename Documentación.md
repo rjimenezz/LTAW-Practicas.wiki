@@ -8,10 +8,10 @@ Este espacio contiene toda la documentación relacionada con las prácticas de l
 
 ## 🔍 **Índice de Contenidos**
 
-- [Breve CV](#breve-cv)
-- [Descripción Técnica del Equipo](#descripción-técnica-del-equipo)
-- [Enlaces de Interés](#enlaces-de-interés)
-- [Licencia](#licencia)
+- [Breve CV](#-breve-cv)
+- [Descripción Técnica del Equipo](#-descripción-técnica-del-equipo)
+- [Enlaces de Interés](#-enlaces-de-interés)
+- [Licencia](#-licencia)
 
 ---
 
