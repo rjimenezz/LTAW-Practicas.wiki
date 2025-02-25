@@ -32,9 +32,8 @@ Soy **Raúl Jiménez Luis**, estudiante de **Ingeniería de Telecomunicaciones**
 | **Componente**  | **Especificaciones** |
 |----------------|----------------|
 | **CPU** | AMD Ryzen 7 7700X 8-Core Processor |
-| **GPU** | AMD Ryzen RX 7800X XT |
+| **GPU** | AMD RX 7800X XT |
 | **RAM** | 32GB DDR5 |
-| **GPU** | NVIDIA RTX 3060 |
 | **Almacenamiento** | SSD NVMe 2TB |
 | **S.O.** | Windows 11 Home |
 | **Periféricos** | Teclado mecánico, Ratón Logitech G203, Doble pantalla:  27" QHD y 27" FHD |
