@@ -1,8 +1,6 @@
-# LTAW - Prácticas
-
 ![Portada Wiki](https://github.com/rjimenezz/LTAW-Practicas/blob/main/P0/wiki/portada.png)
 
-## 🌟 **Bienvenido a la Wiki de _LTAW-Practicas_**
+## 🌟 **Bienvenido a la Wiki de _LTAW-Prácticas_**
 
 Este espacio contiene toda la documentación relacionada con las prácticas de la asignatura **LTAW**.
 
