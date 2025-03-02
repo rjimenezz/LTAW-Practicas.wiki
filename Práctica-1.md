@@ -1,4 +1,16 @@
-# Documentación Técnica
+# Índice
+
+1. [Descripción del Proyecto](#descripción-del-proyecto)
+2. [Estructura de Carpetas](#estructura-de-carpetas)
+3. [Mejoras Implementadas](#mejoras-implementadas)
+4. [Manual de Usuario](#manual-de-usuario)
+   - [Instrucciones de Uso](#instrucciones-de-uso)
+     - [Inicio del Servidor](#inicio-del-servidor)
+     - [Acceso a la Tienda](#acceso-a-la-tienda)
+     - [Navegación](#navegación)
+     - [Recurso Especial `/ls`](#recurso-especial-ls)
+   - [Notas](#notas)
+   - [Pruebas](#pruebas)
 
 ## Descripción del Proyecto
 
