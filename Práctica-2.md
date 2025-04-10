@@ -142,4 +142,4 @@ Este manual ofrece instrucciones para utilizar la tienda online. La aplicación 
 ## Notas Adicionales
 - **Mensajes de Error:** Si ocurre algún error (por ejemplo, falta de stock, credenciales incorrectas o problemas en el pedido), se mostrarán alertas con las correspondientes instrucciones.
 - **Actualización en Tiempo Real:** En la página de detalle del producto, el stock se actualiza según la cantidad agregada al carrito.
-- **Soporte:** Para más detalles técnicos, consulte el documento de [documentación técnica](technical-documentation.md).
+- **Soporte:** Para más detalles técnicos, consulte la documentación técnica.
