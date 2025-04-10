@@ -1,3 +1,40 @@
+# Índice
+
+1. [Descripción del Proyecto](#descripción-del-proyecto)
+2. [Estructura de Carpetas](#estructura-de-carpetas)
+3. [Endpoints y Funcionalidades](#endpoints-y-funcionalidades)
+   
+   3.1. [Autenticación](#autenticación)
+   
+   3.2. [Carrito de Compras](#carrito-de-compras)
+   
+   3.3. [Búsqueda con Autocompletado](#búsqueda-con-autocompletado)
+   
+   3.4. [Listado de Archivos](#listado-de-archivos)
+4. [Mejoras Implementadas en P2](#mejoras-implementadas-en-p2)
+5. [Requisitos Técnicos](#requisitos-técnicos)
+6. [Flujo General del Sistema](#flujo-general-del-sistema)
+7. [Manual de Usuario – Práctica P2](#manual-de-usuario---práctica-p2)
+   
+   7.1. [Introducción](#introducción)
+   
+   7.2. [Requisitos Previos](#requisitos-previos)
+   
+   7.3. [Instrucciones de Uso](#instrucciones-de-uso)
+      
+       7.3.1. [Iniciar el Servidor](#iniciar-el-servidor)
+       
+       7.3.2. [Acceder a la Tienda](#acceder-a-la-tienda)
+       
+       7.3.3. [Uso de la Búsqueda con Autocompletado](#uso-de-la-búsqueda-con-autocompletado)
+       
+       7.3.4. [Visualización del Detalle de un Producto](#visualización-del-detalle-de-un-producto)
+       
+       7.3.5. [Revisar y Finalizar el Pedido](#revisar-y-finalizar-el-pedido)
+       
+       7.3.6. [Cerrar Sesión](#cerrar-sesión)
+8. [Notas Adicionales](#notas-adicionales)
+
 # Documentación Técnica – Práctica P2
 
 ## Descripción del Proyecto
