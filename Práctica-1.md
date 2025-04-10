@@ -46,7 +46,7 @@ P1
    - Navegar a la carpeta `P1` (donde se encuentra `tienda.js`).
    - Ejecutar el comando:
      ```
-     node [tienda.js](http://_vscodecontentref_/8)
+     node tienda.js
      ```
 2. **Acceso a la Tienda:**  
    - En el navegador, abrir la URL:  
