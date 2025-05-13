@@ -1,5 +1,26 @@
 # Documentación Técnica – Práctica 4: Chat nativo con Electron
 
+# Índice – Práctica 4: Chat nativo con Electron
+
+## Documentación Técnica
+
+1. [Descripción general](#1-descripción-general)
+2. [Estructura de ficheros](#2-estructura-de-ficheros)
+3. [Módulos y dependencias](#3-módulos-y-dependencias)
+4. [Flujo de arranque](#4-flujo-de-arranque)
+5. [Mejoras y extensiones implementadas](#5-mejoras-y-extensiones-implementadas)
+6. [Posibles futuras mejoras](#6-posibles-futuras-mejoras)
+
+---
+
+## Manual de Usuario
+
+1. [Requisitos previos](#requisitos-previos)
+2. [Instalación y arranque](#instalación-y-arranque)
+3. [Conectar clientes](#conectar-clientes)
+4. [Uso de la interfaz de servidor](#uso-de-la-interfaz-de-servidor)
+5. [Cerrar la aplicación](#cerrar-la-aplicación)
+
 ## 1. Descripción general  
 Esta aplicación convierte el servidor de chat de la Práctica 3 en un cliente nativo Electron.  
 - Arranca un servidor HTTP + Socket.IO en el puerto 8080 para gestionar el chat.  
